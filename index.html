@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cubic Creations | Custom 3D Printed Figures</title>
+    <title>Cubic Creations | Premium 3D Fidgets & Figures</title>
     <style>
         /* --- Reset & Global Styles --- */
         * {
@@ -138,7 +138,7 @@
             border-radius: 2px;
         }
 
-        /* --- Gallery Section --- */
+        /* --- Gallery / Products Section --- */
         .gallery-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -167,9 +167,8 @@
             position: relative;
         }
 
-        /* Placeholder graphic styling */
         .gallery-img::before {
-            content: '▰ Cubic Model ▰';
+            content: '▰ Cubic 3D Print ▰';
             font-weight: bold;
             color: #475569;
             font-size: 1.2rem;
@@ -202,6 +201,9 @@
             padding: 2.5rem 2rem;
             text-align: center;
             position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
         }
 
         .price-card.featured {
@@ -221,9 +223,9 @@
         }
 
         .price {
-            font-size: 2.5rem;
-            font-weight: 700;
-            margin: 1.5rem 0;
+            font-size: 3rem;
+            font-weight: 800;
+            margin: 1rem 0;
             color: var(--accent-color);
         }
 
@@ -258,7 +260,7 @@
             color: var(--text-muted);
         }
 
-        .form-group input, .form-group textarea {
+        .form-group input, .form-group textarea, .form-group select {
             width: 100%;
             padding: 0.75rem;
             background-color: var(--bg-color);
@@ -268,7 +270,7 @@
             outline: none;
         }
 
-        .form-group input:focus, .form-group textarea:focus {
+        .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
             border-color: var(--accent-color);
         }
 
@@ -291,7 +293,7 @@
         /* --- Responsive Style --- */
         @media (max-width: 768px) {
             .nav-links {
-                display: none; /* Simple fallback for mobile brevity */
+                display: none;
             }
             .hero-content h1 {
                 font-size: 2.5rem;
@@ -308,9 +310,9 @@
             <nav>
                 <ul class="nav-links">
                     <li><a href="#hero">Home</a></li>
-                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#products">Products</a></li>
                     <li><a href="#pricing">Pricing</a></li>
-                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#contact">Order Now</a></li>
                 </ul>
             </nav>
         </div>
@@ -319,35 +321,35 @@
     <!-- Hero Section -->
     <section id="hero">
         <div class="hero-content">
-            <h1>Bring Your Imagination<br>Into the 3D World</h1>
-            <p>From concept sketch to stunning physical reality. We design and manufacture premium, high-detail custom 3D figures and collectibles.</p>
-            <a href="#gallery" class="btn">Explore Creations</a>
+            <h1>Premium 3D Printed<br>Fidgets & Figures</h1>
+            <p>Addictive tactile designs, smooth geometric motion, and fully flexible pocket companions. Engineered to perfection, printed just for you.</p>
+            <a href="#products" class="btn">View Our Collection</a>
         </div>
     </section>
 
-    <!-- Gallery Section -->
-    <section id="gallery">
-        <h2 class="section-title">Our Creations</h2>
+    <!-- Products Showcase Section -->
+    <section id="products">
+        <h2 class="section-title">Our Best Sellers</h2>
         <div class="gallery-grid">
             <div class="gallery-item">
                 <div class="gallery-img" style="background: linear-gradient(45deg, #1e1b4b, #311042);"></div>
                 <div class="gallery-info">
-                    <h3>Cyber Samurai</h3>
-                    <p>A fusion of traditional armor and futuristic cyberpunk aesthetics. Ultra-detailed resin print.</p>
+                    <h3>Articulated Animals</h3>
+                    <p>Fully flexible, print-in-place creature companions. Perfectly balanced links allow realistic fluid movement.</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-img" style="background: linear-gradient(45deg, #03346e, #12162e);"></div>
+                <div class="gallery-info">
+                    <h3>Infinity Cubes</h3>
+                    <p>The ultimate sensory desktop accessory. Folds infinitely across multiple axes for non-stop soothing tactile feedback.</p>
                 </div>
             </div>
             <div class="gallery-item">
                 <div class="gallery-img" style="background: linear-gradient(45deg, #064e3b, #022c22);"></div>
                 <div class="gallery-info">
-                    <h3>Forest Druid</h3>
-                    <p>Tabletop RPG miniature featuring organic textures and intricate magical spell effects.</p>
-                </div>
-            </div>
-            <div class="gallery-item">
-                <div class="gallery-img" style="background: linear-gradient(45deg, #701a75, #4c0519);"></div>
-                <div class="gallery-info">
-                    <h3>Chibi Mech Warrior</h3>
-                    <p>Cute yet formidable. Stylized collectible figure with premium matte hand-painted finish.</p>
+                    <h3>Vortex Triangles</h3>
+                    <p>Mesmerizing optical kinetic art pieces. Watch interlocking geometry glide seamlessly through itself.</p>
                 </div>
             </div>
         </div>
@@ -355,73 +357,89 @@
 
     <!-- Pricing Section -->
     <section id="pricing">
-        <h2 class="section-title">Our Services</h2>
+        <h2 class="section-title">Affordable Flat Rates</h2>
         <div class="pricing-grid">
+            <!-- Infinity Cubes -->
             <div class="price-card">
-                <h3>Print Ready</h3>
-                <p>You provide the 3D file, we print it.</p>
-                <div class="price">$49+</div>
+                <div>
+                    <h3>Infinity Cubes</h3>
+                    <p>Pocket-sized infinite folding motion.</p>
+                    <div class="price">$5</div>
+                </div>
                 <ul class="price-features">
-                    <li>Premium Resin or PLA</li>
-                    <li>Basic Support Removal</li>
-                    <li>Standard Shipping</li>
+                    <li>Multi-axis joint design</li>
+                    <li>Premium durable PLA</li>
+                    <li>Great for focus and tactile relief</li>
                 </ul>
-                <a href="#contact" class="btn">Get Started</a>
+                <a href="#contact" class="btn">Order Now</a>
             </div>
+            <!-- Articulated Animals -->
             <div class="price-card featured">
-                <div class="badge">Popular</div>
-                <h3>Custom Design</h3>
-                <p>We model your idea from scratch.</p>
-                <div class="price">$199+</div>
+                <div class="badge">Trending</div>
+                <div>
+                    <h3>Articulated Animals</h3>
+                    <p>Flexy creature companions.</p>
+                    <div class="price">$3</div>
+                </div>
                 <ul class="price-features">
-                    <li>1-on-1 Design Consultation</li>
-                    <li>High-Poly 3D Modeling</li>
-                    <li>Master-Tier 3D Print</li>
-                    <li>Digital .STL File Included</li>
+                    <li>Fluid interlocking chain links</li>
+                    <li>Fun desk companion textures</li>
+                    <li>Available in custom colorways</li>
                 </ul>
-                <a href="#contact" class="btn">Commission Us</a>
+                <a href="#contact" class="btn">Order Now</a>
             </div>
+            <!-- Vortex Triangles -->
             <div class="price-card">
-                <h3>Full Production</h3>
-                <p>Design, print, and professional painting.</p>
-                <div class="price">$349+</div>
+                <div>
+                    <h3>Vortex Triangles</h3>
+                    <p>Mesmerizing kinetic visual loops.</p>
+                    <div class="price">$4</div>
+                </div>
                 <ul class="price-features">
-                    <li>Everything in Custom Design</li>
-                    <li>Professional Hand-Painting</li>
-                    <li>Custom Display Base</li>
-                    <li>Premium Packaging</li>
+                    <li>Pass-through nested geometry</li>
+                    <li>Satisfying drop mechanics</li>
+                    <li>Stunning optical illusion shape</li>
                 </ul>
-                <a href="#contact" class="btn">Go Pro</a>
+                <a href="#contact" class="btn">Order Now</a>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact">
-        <h2 class="section-title">Start Your Project</h2>
-        <div class="contact-container">
-            <form onsubmit="alert('Thank you for reaching out! Cubic Creations will contact you soon.'); return false;">
-                <div class="form-group">
-                    <label for="name">Name</label>
-                    <input type="text" id="name" required placeholder="John Doe">
-                </div>
-                <div class="form-group">
-                    <label for="email">Email</label>
-                    <input type="email" id="email" required placeholder="john@example.com">
-                </div>
-                <div class="form-group">
-                    <label for="idea">Describe Your Figure Idea</label>
-                    <textarea id="idea" rows="5" required placeholder="Tell us about the character, size, and style you are looking for..."></textarea>
-                </div>
-                <button type="submit" class="btn">Send Inquiry</button>
-            </form>
-        </div>
-    </section>
+    <!-- Contact & Order Pipeline Section -->
+    
 
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2026 Cubic Creations. All rights reserved. Transforming voxels into reality.</p>
-    </footer>
+    <<section id="contact">
+    <h2 class="section-title">Place An Order</h2>
+    <div class="contact-container">
+        <form action="https://formspree.io/f/xzdlqrly" method="POST">
+            <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" required placeholder="John Doe">
+            </div>
 
-</body>
-</html>
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="_replyto" required placeholder="john@example.com">
+            </div>
+
+            <div class="form-group">
+                <label for="product-select">Select What You Want</label>
+                <select id="product-select" name="requested_product" required>
+                    <option value="" disabled selected>Choose an item...</option>
+                    <option value="Articulated Animal ($3)">Articulated Animal — $3</option>
+                    <option value="Vortex Triangle ($4)">Vortex Triangle — $4</option>
+                    <option value="Infinity Cube ($5)">Infinity Cube — $5</option>
+                    <option value="Bulk Mix / Multi-Order">Multiple Items / Bulk Bundle</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="details">Color Preferences & Quantities</label>
+                <textarea id="details" name="order_details" rows="4" required placeholder="Let us know how many you want, your preferred colors, or shipping notes..."></textarea>
+            </div>
+
+            <input type="hidden" name="_subject" value="New Cubic Creations Order Inquiry!">
+            <button type="submit" class="btn">Submit Order Request</button>
+        </form>
+    </div>
+</section>
